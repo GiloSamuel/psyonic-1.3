@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MovementStats" load_steps=2 format=3 uid="uid://dlmu14k1o14ao"]
+
+[ext_resource type="Script" uid="uid://dmsugyqd4cyeo" path="res://player/movementStats.gd" id="1_t6q4f"]
+
+[resource]
+script = ExtResource("1_t6q4f")
+time_to_jump_apex = 0.4
+time_to_land = 0.2
+jump_height = 1.5
+jump_distance = 5.0
+sprint_jump_distance = 14.0
+aim_jump_distance = 1.0
+acceleration = 100.0
+in_air_acceleration = 5.0
+metadata/_custom_type_script = "uid://dmsugyqd4cyeo"

@@ -1,0 +1,267 @@
+[gd_scene load_steps=22 format=3 uid="uid://brfjbgub5sh0g"]
+
+[ext_resource type="Script" uid="uid://chkvphbr340xs" path="res://player/player.gd" id="1_oul6g"]
+[ext_resource type="Script" uid="uid://bwhmm1rnia5vf" path="res://player/camHolder.gd" id="2_rkbax"]
+[ext_resource type="Script" uid="uid://c65n1k5jh8jpd" path="res://player/StateMachine/playerStateMachine/parent_state_machine.gd" id="4_tqiix"]
+[ext_resource type="Script" uid="uid://biq62bhpu6sp" path="res://player/StateMachine/parent_state_machine/unarmed.gd" id="5_e7oew"]
+[ext_resource type="Script" uid="uid://87o6le13twcs" path="res://player/StateMachine/playerStateMachine/playerStateMachine.gd" id="10_8t03j"]
+[ext_resource type="Script" uid="uid://bobj8f3rdpgmk" path="res://player/StateMachine/playerStateMachine/states/idle.gd" id="11_ebec5"]
+[ext_resource type="Resource" uid="uid://dlmu14k1o14ao" path="res://player/playerMovementStats.tres" id="11_x7c3f"]
+[ext_resource type="Script" uid="uid://cuhvsh1p584an" path="res://player/StateMachine/playerStateMachine/states/run.gd" id="12_yllr7"]
+[ext_resource type="Script" uid="uid://17mvmcfumuuv" path="res://player/StateMachine/playerStateMachine/states/aim_walk.gd" id="13_c35mf"]
+[ext_resource type="Script" uid="uid://fylywjns0ysv" path="res://player/StateMachine/playerStateMachine/states/jump.gd" id="13_yllr7"]
+[ext_resource type="Script" uid="uid://sfwr6ewk575p" path="res://player/StateMachine/playerStateMachine/states/aim_idle.gd" id="14_65viv"]
+[ext_resource type="Script" uid="uid://bn50wdkfwymv" path="res://player/StateMachine/playerStateMachine/states/fall.gd" id="14_kb6p2"]
+[ext_resource type="Script" uid="uid://i68bsh68bf0s" path="res://player/StateMachine/playerStateMachine/states/aim_fall.gd" id="15_65viv"]
+[ext_resource type="PackedScene" uid="uid://bt1h2wq6k2hwu" path="res://player/character_model.tscn" id="15_besiu"]
+[ext_resource type="Script" uid="uid://cdgfuhv352lbj" path="res://player/StateMachine/playerStateMachine/states/sprint.gd" id="15_wodsf"]
+[ext_resource type="Script" uid="uid://excecx7rb73v" path="res://player/StateMachine/playerStateMachine/states/sprint_jump.gd" id="16_tqiix"]
+[ext_resource type="Script" uid="uid://doxuggiirvwov" path="res://player/StateMachine/playerStateMachine/states/sprint_fall.gd" id="17_e7oew"]
+[ext_resource type="Script" uid="uid://dusaegrpslc0v" path="res://player/StateMachine/parent_state_machine/armed.gd" id="18_e7oew"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_onrkg"]
+height = 1.8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_rkbax"]
+margin = 0.01
+radius = 0.4
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_g1dw6"]
+margin = 0.01
+radius = 0.1
+
+[node name="player" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 7
+script = ExtResource("1_oul6g")
+
+[node name="standColShape" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_onrkg")
+
+[node name="camHolder" type="Node3D" parent="." node_paths=PackedStringArray("character", "edge_spring_arm", "rear_spring_arm", "camera")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65697, 0)
+script = ExtResource("2_rkbax")
+character = NodePath("..")
+edge_spring_arm = NodePath("edgeSpringArm")
+rear_spring_arm = NodePath("edgeSpringArm/rearSpingArm")
+camera = NodePath("edgeSpringArm/rearSpingArm/Camera3D")
+
+[node name="edgeSpringArm" type="SpringArm3D" parent="camHolder"]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0, 0)
+collision_mask = 5
+shape = SubResource("SphereShape3D_rkbax")
+spring_length = 0.5
+
+[node name="rearSpingArm" type="SpringArm3D" parent="camHolder/edgeSpringArm"]
+transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -2.18557e-08, 0, 0.5)
+collision_mask = 5
+shape = SubResource("SphereShape3D_g1dw6")
+spring_length = 1.5
+
+[node name="Camera3D" type="Camera3D" parent="camHolder/edgeSpringArm/rearSpingArm"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.5)
+
+[node name="characterModel" parent="." instance=ExtResource("15_besiu")]
+
+[node name="xbot" parent="characterModel" index="0"]
+transform = Transform3D(-1, 0, 1.50996e-07, 0, 1, 0, -1.50996e-07, 0, -1, 0, 0, 0)
+
+[node name="GeneralSkeleton" parent="characterModel/xbot/Armature" index="0"]
+bones/0/position = Vector3(-0.000439441, 1.01121, 0.0084948)
+bones/0/rotation = Quaternion(-0.0179126, -0.0534258, 0.00968599, 0.998364)
+bones/1/rotation = Quaternion(0.0188427, 0.0046537, -0.0106364, 0.999755)
+bones/2/rotation = Quaternion(0.0266394, -0.0229598, 0.00801905, 0.999349)
+bones/4/rotation = Quaternion(0.162991, 0.12306, -0.00966617, 0.978875)
+bones/5/rotation = Quaternion(-0.113871, -0.0458174, -0.00289833, 0.992434)
+bones/7/rotation = Quaternion(0.52408, -0.480225, -0.518801, -0.474942)
+bones/8/rotation = Quaternion(0.00299082, 0.833612, -0.519974, 0.186302)
+bones/9/rotation = Quaternion(0.185551, 0.693718, -0.186121, 0.670585)
+bones/10/rotation = Quaternion(0.0101888, -0.65175, 0.118011, 0.749127)
+bones/11/rotation = Quaternion(-0.15233, -0.637782, -0.185916, 0.731755)
+bones/12/rotation = Quaternion(0.103322, -0.0400478, -0.00522806, 0.993828)
+bones/13/rotation = Quaternion(0.102819, -0.0417073, -0.0020781, 0.993823)
+bones/15/rotation = Quaternion(-0.00196064, 0.000289, 6.6065e-05, 0.999998)
+bones/16/rotation = Quaternion(0.179936, -0.0264013, 0.00449737, 0.983314)
+bones/17/rotation = Quaternion(0.180365, -0.0227739, 0.00663751, 0.983314)
+bones/19/rotation = Quaternion(0.00796511, -0.00065302, -5.13883e-05, 0.999968)
+bones/20/rotation = Quaternion(0.194659, -0.0209508, 0.0162188, 0.980513)
+bones/21/rotation = Quaternion(0.195536, -0.0169621, 0.00853317, 0.980513)
+bones/23/rotation = Quaternion(0.0297485, -0.000385105, 0.000170344, 0.999557)
+bones/24/rotation = Quaternion(0.210563, -0.0122428, -0.000566772, 0.977503)
+bones/25/rotation = Quaternion(0.21028, -0.00255666, -0.0162058, 0.977504)
+bones/27/rotation = Quaternion(0.0603585, 0.00124594, -0.00183495, 0.998174)
+bones/28/rotation = Quaternion(0.221321, -0.00309631, -0.00244846, 0.975193)
+bones/29/rotation = Quaternion(0.220928, -0.00537599, -0.0126757, 0.975193)
+bones/31/rotation = Quaternion(0.525569, 0.478719, 0.514548, -0.479423)
+bones/32/rotation = Quaternion(-0.0630323, 0.8219, -0.561783, -0.0700552)
+bones/33/rotation = Quaternion(0.219987, -0.685518, 0.220131, 0.658189)
+bones/34/rotation = Quaternion(-0.0553916, 0.66988, -0.14478, 0.726107)
+bones/35/rotation = Quaternion(-0.224664, 0.737335, 0.196598, 0.605981)
+bones/36/rotation = Quaternion(0.102621, 0.0397761, 0.00519233, 0.993912)
+bones/37/rotation = Quaternion(0.102083, 0.0414079, 0.00206297, 0.993912)
+bones/39/rotation = Quaternion(-0.00196065, -0.000289258, -6.64414e-05, 0.999998)
+bones/40/rotation = Quaternion(0.179936, 0.0264018, -0.0044973, 0.983314)
+bones/41/rotation = Quaternion(0.180365, 0.0227736, -0.00663781, 0.983314)
+bones/43/rotation = Quaternion(0.00796487, 0.000653331, 5.12316e-05, 0.999968)
+bones/44/rotation = Quaternion(0.194666, 0.020951, -0.0162195, 0.980512)
+bones/45/rotation = Quaternion(0.195541, 0.0169623, -0.00853397, 0.980512)
+bones/47/rotation = Quaternion(0.0297483, 0.000384954, -0.000170284, 0.999557)
+bones/48/rotation = Quaternion(0.210563, 0.0122428, 0.000566632, 0.977503)
+bones/49/rotation = Quaternion(0.210281, 0.00255665, 0.0162055, 0.977503)
+bones/51/rotation = Quaternion(0.0603587, -0.00124612, 0.00183484, 0.998174)
+bones/52/rotation = Quaternion(0.221321, 0.00309634, 0.002447, 0.975193)
+bones/53/rotation = Quaternion(0.220928, 0.0053766, 0.0126761, 0.975193)
+bones/55/rotation = Quaternion(0.0113503, 0.0146645, 0.999326, 0.0316848)
+bones/56/rotation = Quaternion(-0.00447766, 0.983907, -0.178626, -0.000289387)
+bones/57/rotation = Quaternion(-0.0455826, 0.594282, -0.79794, -0.0896834)
+bones/60/rotation = Quaternion(0.0425292, 0.116771, 0.991932, -0.0250387)
+bones/61/rotation = Quaternion(0.00466511, 0.982667, -0.185323, 0.000294254)
+bones/62/rotation = Quaternion(0.0299785, 0.670712, -0.737861, 0.0693379)
+
+[node name="AnimationTree" parent="characterModel" index="1"]
+parameters/Run_Blend/blend_position = Vector2(0, 0)
+parameters/Run_Blend_armed/blend_position = Vector2(-0.00248963, -1.34337)
+parameters/Sprint_Blend/blend_position = Vector2(0, 0)
+parameters/Sprint_Blend_armed/blend_position = Vector2(0, 0)
+parameters/Walk_Blend/blend_position = -0.100447
+parameters/Walk_blend_armed/blend_position = false
+parameters/armed/current_index = 0.0
+
+[node name="floorRayCast" type="RayCast3D" parent="."]
+target_position = Vector3(0, 0.5, 0)
+
+[node name="StateMachine" type="Node" parent="." node_paths=PackedStringArray("AnimatedModel", "start_state")]
+script = ExtResource("4_tqiix")
+AnimatedModel = NodePath("../characterModel")
+start_state = NodePath("Unarmed")
+
+[node name="Unarmed" type="Node" parent="StateMachine" node_paths=PackedStringArray("statemachine")]
+script = ExtResource("5_e7oew")
+statemachine = NodePath("UnarmedStateMachine")
+status = "unarmed"
+
+[node name="UnarmedStateMachine" type="Node" parent="StateMachine/Unarmed" node_paths=PackedStringArray("character_model", "start_state")]
+script = ExtResource("10_8t03j")
+player_movement_stats = ExtResource("11_x7c3f")
+character_model = NodePath("../../../characterModel")
+start_state = NodePath("Idle")
+
+[node name="Idle" type="Node" parent="StateMachine/Unarmed/UnarmedStateMachine"]
+script = ExtResource("11_ebec5")
+on_enter_animation = "idle"
+
+[node name="Run" type="Node" parent="StateMachine/Unarmed/UnarmedStateMachine"]
+script = ExtResource("12_yllr7")
+on_enter_animation = "run"
+
+[node name="AimWalk" type="Node" parent="StateMachine/Unarmed/UnarmedStateMachine"]
+script = ExtResource("13_c35mf")
+on_enter_animation = "walk"
+
+[node name="AimIdle" type="Node" parent="StateMachine/Unarmed/UnarmedStateMachine"]
+script = ExtResource("14_65viv")
+on_enter_animation = "idle"
+
+[node name="AimFall" type="Node" parent="StateMachine/Unarmed/UnarmedStateMachine" node_paths=PackedStringArray("floor_ray_cast")]
+script = ExtResource("15_65viv")
+floor_ray_cast = NodePath("../../../../floorRayCast")
+on_enter_animation = "fall"
+
+[node name="Sprint" type="Node" parent="StateMachine/Unarmed/UnarmedStateMachine"]
+script = ExtResource("15_wodsf")
+on_enter_animation = "sprint"
+
+[node name="Jump" type="Node" parent="StateMachine/Unarmed/UnarmedStateMachine"]
+script = ExtResource("13_yllr7")
+on_enter_animation = "jump"
+
+[node name="Fall" type="Node" parent="StateMachine/Unarmed/UnarmedStateMachine" node_paths=PackedStringArray("floor_ray_cast")]
+script = ExtResource("14_kb6p2")
+floor_ray_cast = NodePath("../../../../floorRayCast")
+on_enter_animation = "fall"
+
+[node name="SprintJump" type="Node" parent="StateMachine/Unarmed/UnarmedStateMachine"]
+script = ExtResource("16_tqiix")
+on_enter_animation = "jump"
+
+[node name="SprintFall" type="Node" parent="StateMachine/Unarmed/UnarmedStateMachine" node_paths=PackedStringArray("floor_ray_cast")]
+script = ExtResource("17_e7oew")
+floor_ray_cast = NodePath("../../../../floorRayCast")
+on_enter_animation = "fall"
+
+[node name="Armed" type="Node" parent="StateMachine" node_paths=PackedStringArray("statemachine")]
+script = ExtResource("18_e7oew")
+statemachine = NodePath("ArmedStateMachine")
+status = "armed"
+
+[node name="ArmedStateMachine" type="Node" parent="StateMachine/Armed" node_paths=PackedStringArray("character_model", "start_state")]
+script = ExtResource("10_8t03j")
+player_movement_stats = ExtResource("11_x7c3f")
+character_model = NodePath("../../../characterModel")
+start_state = NodePath("Idle")
+
+[node name="Idle" type="Node" parent="StateMachine/Armed/ArmedStateMachine"]
+script = ExtResource("11_ebec5")
+on_enter_animation = "idle"
+
+[node name="Run" type="Node" parent="StateMachine/Armed/ArmedStateMachine"]
+script = ExtResource("12_yllr7")
+on_enter_animation = "run"
+
+[node name="AimWalk" type="Node" parent="StateMachine/Armed/ArmedStateMachine"]
+script = ExtResource("13_c35mf")
+on_enter_animation = "walk"
+
+[node name="AimIdle" type="Node" parent="StateMachine/Armed/ArmedStateMachine"]
+script = ExtResource("14_65viv")
+on_enter_animation = "idle"
+
+[node name="AimFall" type="Node" parent="StateMachine/Armed/ArmedStateMachine" node_paths=PackedStringArray("floor_ray_cast")]
+script = ExtResource("15_65viv")
+floor_ray_cast = NodePath("../../../../floorRayCast")
+on_enter_animation = "fall"
+
+[node name="Sprint" type="Node" parent="StateMachine/Armed/ArmedStateMachine"]
+script = ExtResource("15_wodsf")
+on_enter_animation = "sprint"
+
+[node name="Jump" type="Node" parent="StateMachine/Armed/ArmedStateMachine"]
+script = ExtResource("13_yllr7")
+on_enter_animation = "jump"
+
+[node name="Fall" type="Node" parent="StateMachine/Armed/ArmedStateMachine" node_paths=PackedStringArray("floor_ray_cast")]
+script = ExtResource("14_kb6p2")
+floor_ray_cast = NodePath("../../../../floorRayCast")
+on_enter_animation = "fall"
+
+[node name="SprintJump" type="Node" parent="StateMachine/Armed/ArmedStateMachine"]
+script = ExtResource("16_tqiix")
+on_enter_animation = "jump"
+
+[node name="SprintFall" type="Node" parent="StateMachine/Armed/ArmedStateMachine" node_paths=PackedStringArray("floor_ray_cast")]
+script = ExtResource("17_e7oew")
+floor_ray_cast = NodePath("../../../../floorRayCast")
+on_enter_animation = "fall"
+
+[connection signal="mouse_rotated" from="camHolder" to="characterModel" method="_on_cam_holder_mouse_rotated"]
+[connection signal="aim_entered" from="StateMachine/Unarmed/UnarmedStateMachine/AimWalk" to="camHolder" method="_on_aim_entered"]
+[connection signal="aim_exited" from="StateMachine/Unarmed/UnarmedStateMachine/AimWalk" to="camHolder" method="_on_aim_exited"]
+[connection signal="aim_entered" from="StateMachine/Unarmed/UnarmedStateMachine/AimIdle" to="camHolder" method="_on_aim_entered"]
+[connection signal="aim_exited" from="StateMachine/Unarmed/UnarmedStateMachine/AimIdle" to="camHolder" method="_on_aim_exited"]
+[connection signal="aim_entered" from="StateMachine/Unarmed/UnarmedStateMachine/AimFall" to="camHolder" method="_on_aim_entered"]
+[connection signal="aim_exited" from="StateMachine/Unarmed/UnarmedStateMachine/AimFall" to="camHolder" method="_on_aim_exited"]
+[connection signal="sprint_ended" from="StateMachine/Unarmed/UnarmedStateMachine/Sprint" to="camHolder" method="_on_sprint_ended"]
+[connection signal="sprint_started" from="StateMachine/Unarmed/UnarmedStateMachine/Sprint" to="camHolder" method="_on_sprint_sprint_started"]
+[connection signal="sprint_ended" from="StateMachine/Unarmed/UnarmedStateMachine/SprintFall" to="camHolder" method="_on_sprint_ended"]
+[connection signal="aim_entered" from="StateMachine/Armed/ArmedStateMachine/AimWalk" to="camHolder" method="_on_aim_entered"]
+[connection signal="aim_exited" from="StateMachine/Armed/ArmedStateMachine/AimWalk" to="camHolder" method="_on_aim_exited"]
+[connection signal="aim_entered" from="StateMachine/Armed/ArmedStateMachine/AimIdle" to="camHolder" method="_on_aim_entered"]
+[connection signal="aim_exited" from="StateMachine/Armed/ArmedStateMachine/AimIdle" to="camHolder" method="_on_aim_exited"]
+[connection signal="aim_entered" from="StateMachine/Armed/ArmedStateMachine/AimFall" to="camHolder" method="_on_aim_entered"]
+[connection signal="aim_exited" from="StateMachine/Armed/ArmedStateMachine/AimFall" to="camHolder" method="_on_aim_exited"]
+[connection signal="sprint_ended" from="StateMachine/Armed/ArmedStateMachine/Sprint" to="camHolder" method="_on_sprint_ended"]
+[connection signal="sprint_started" from="StateMachine/Armed/ArmedStateMachine/Sprint" to="camHolder" method="_on_sprint_sprint_started"]
+[connection signal="sprint_ended" from="StateMachine/Armed/ArmedStateMachine/SprintFall" to="camHolder" method="_on_sprint_ended"]
+
+[editable path="characterModel"]

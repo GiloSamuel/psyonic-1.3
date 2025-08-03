@@ -1,0 +1,131 @@
+[gd_scene load_steps=20 format=3 uid="uid://brttgw8at3l50"]
+
+[ext_resource type="Texture2D" uid="uid://bigwucdnu5i07" path="res://Assets/hdris/kloofendal_48d_partly_cloudy_puresky_2k.hdr" id="1_0vnp3"]
+[ext_resource type="Texture2D" uid="uid://ox3w51e627nr" path="res://Assets/prototype textures/Dark/texture_03.png" id="2_4dhdh"]
+[ext_resource type="Texture2D" uid="uid://cmhq6rhnrb1r2" path="res://Assets/prototype textures/Orange/texture_03.png" id="3_4yl71"]
+[ext_resource type="PackedScene" uid="uid://brfjbgub5sh0g" path="res://player/player.tscn" id="4_4dhdh"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_qorpe"]
+panorama = ExtResource("1_0vnp3")
+
+[sub_resource type="Sky" id="Sky_mk7rb"]
+sky_material = SubResource("PanoramaSkyMaterial_qorpe")
+
+[sub_resource type="Environment" id="Environment_y3nqa"]
+background_mode = 2
+sky = SubResource("Sky_mk7rb")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_4dhdh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u6k7y"]
+size = Vector3(500, 1, 500)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_75t11"]
+albedo_texture = ExtResource("2_4dhdh")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_q6ps6"]
+size = Vector3(500, 1, 500)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_y4jod"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4plsb"]
+custom_solver_bias = 1.0
+margin = 0.0
+size = Vector3(100, 1, 10)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0byom"]
+albedo_texture = ExtResource("3_4yl71")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ym8wx"]
+albedo_color = Color(0.329412, 0.329412, 0.329412, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_a50qs"]
+size = Vector3(100, 1, 10)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vrob7"]
+albedo_texture = ExtResource("3_4yl71")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wuros"]
+albedo_texture = ExtResource("3_4yl71")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8x3mw"]
+albedo_texture = ExtResource("3_4yl71")
+
+[node name="world" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_y3nqa")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.863072, 0.24903, 0.439421, -0.43553, 0.807511, 0.397794, -0.255775, -0.534705, 0.8054, 0, 8.58788, 0)
+
+[node name="levelDesign" type="Node3D" parent="."]
+
+[node name="floor" type="StaticBody3D" parent="levelDesign"]
+collision_mask = 7
+physics_material_override = SubResource("PhysicsMaterial_4dhdh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="levelDesign/floor"]
+shape = SubResource("BoxShape3D_u6k7y")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="levelDesign/floor"]
+material_override = SubResource("StandardMaterial3D_75t11")
+mesh = SubResource("BoxMesh_q6ps6")
+
+[node name="wall3" type="StaticBody3D" parent="levelDesign" groups=["climbable"]]
+transform = Transform3D(-4.37114e-08, -1, -4.37114e-08, 0, -4.37114e-08, 1, -1, 4.37114e-08, 1.91069e-15, -49.3807, 5.17158, 0.0354819)
+collision_mask = 7
+physics_material_override = SubResource("PhysicsMaterial_y4jod")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="levelDesign/wall3"]
+shape = SubResource("BoxShape3D_4plsb")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="levelDesign/wall3"]
+material_override = SubResource("StandardMaterial3D_0byom")
+material_overlay = SubResource("StandardMaterial3D_ym8wx")
+mesh = SubResource("BoxMesh_a50qs")
+
+[node name="wall4" type="StaticBody3D" parent="levelDesign" groups=["climbable"]]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -0.0533409, 4.62481, -49.6227)
+collision_mask = 7
+physics_material_override = SubResource("PhysicsMaterial_y4jod")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="levelDesign/wall4"]
+shape = SubResource("BoxShape3D_4plsb")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="levelDesign/wall4"]
+material_override = SubResource("StandardMaterial3D_vrob7")
+material_overlay = SubResource("StandardMaterial3D_ym8wx")
+mesh = SubResource("BoxMesh_a50qs")
+
+[node name="wall5" type="StaticBody3D" parent="levelDesign" groups=["climbable"]]
+transform = Transform3D(-4.37114e-08, 1, -4.37114e-08, 0, -4.37114e-08, -1, -1, -4.37114e-08, 1.91069e-15, 49.3838, 4.62481, 0.108122)
+collision_mask = 7
+physics_material_override = SubResource("PhysicsMaterial_y4jod")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="levelDesign/wall5"]
+shape = SubResource("BoxShape3D_4plsb")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="levelDesign/wall5"]
+material_override = SubResource("StandardMaterial3D_wuros")
+material_overlay = SubResource("StandardMaterial3D_ym8wx")
+mesh = SubResource("BoxMesh_a50qs")
+
+[node name="wall6" type="StaticBody3D" parent="levelDesign" groups=["climbable"]]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 8.41782, 4.62481, 48.0397)
+collision_mask = 7
+physics_material_override = SubResource("PhysicsMaterial_y4jod")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="levelDesign/wall6"]
+shape = SubResource("BoxShape3D_4plsb")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="levelDesign/wall6"]
+material_override = SubResource("StandardMaterial3D_8x3mw")
+material_overlay = SubResource("StandardMaterial3D_ym8wx")
+mesh = SubResource("BoxMesh_a50qs")
+
+[node name="player" parent="." instance=ExtResource("4_4dhdh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 13.8476, 0)

@@ -1,0 +1,2491 @@
+[gd_scene load_steps=9 format=3 uid="uid://bj62khm7sjbh6"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_o6xl0"]
+sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+
+[sub_resource type="Sky" id="Sky_tipki"]
+sky_material = SubResource("ProceduralSkyMaterial_o6xl0")
+
+[sub_resource type="Environment" id="Environment_85g3d"]
+background_mode = 2
+sky = SubResource("Sky_tipki")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_choun"]
+uv1_triplanar = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ya4ey"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eb6dy"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_trceg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a8y0u"]
+
+[node name="world" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.611892, -0.592352, 0.524126, -0.548748, 0.795168, 0.258038, -0.569617, -0.129722, -0.811609, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_85g3d")
+
+[node name="map" type="Node3D" parent="."]
+
+[node name="floor" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 0, -0.9, 0)
+material_overlay = SubResource("StandardMaterial3D_choun")
+calculate_tangents = false
+use_collision = true
+size = Vector3(2000, 1, 2000)
+
+[node name="box" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 0.70377, 0.896973, 0, -1.62142, 0.389326, -0.713204, 0.282557, -6.84338)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box18" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -0.713204, 3.53238, -32.4785)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box22" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -23.6648, 3.53238, -15.7039)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box19" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 12.9423, 3.53238, -32.4785)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box20" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 12.9423, 3.53238, -25.5724)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box21" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 12.9423, 3.53238, -25.5724)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box6" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -0.713204, 3.53238, 18.1521)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box2" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 7.22046, 0.9, 4.9913)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box10" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 14.9996, 0.9, -13.7168)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box11" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 7.22046, 0.9, -7.41466)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box12" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 19.2205, 0.9, -7.41466)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box13" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 19.2205, 0.9, 2.47993)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box14" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 25.3938, 0.9, -17.7881)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box15" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 25.3938, 0.9, -3.96367)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box16" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 32.1085, 0.9, -3.96367)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box17" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 32.1085, 0.9, 5.29305)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box3" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 7.22046, 0.9, 16.8659)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box7" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 14.5801, 0.9, 16.8659)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box4" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 14.3331, 2.661, 11.0116)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box8" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 25.6053, 2.661, 11.0116)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box5" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -9.66642, 2.661, 11.0116)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box9" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -9.66642, 2.661, 2.78495)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box23" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -9.66642, 2.661, -22.3081)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box24" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -31.3521, 2.661, -22.3081)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box25" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -31.3521, 2.661, -6.15)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box26" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -31.3521, 2.661, 22.4164)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box27" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -22.3521, 2.661, 22.4164)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box28" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 355.979, 3.53238, 199.268)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box29" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 355.979, 3.53238, 169.981)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box30" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 333.028, 3.53238, 186.755)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box31" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 369.635, 3.53238, 169.981)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box32" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 369.635, 3.53238, 176.887)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box33" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 369.635, 3.53238, 176.887)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box34" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 355.979, 3.53238, 220.611)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box35" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.913, 0.9, 207.451)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box36" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 371.692, 0.9, 188.742)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box37" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.913, 0.9, 195.045)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box38" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 375.913, 0.9, 195.045)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box39" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 375.913, 0.9, 204.939)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box40" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 382.086, 0.9, 184.671)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box41" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 382.086, 0.9, 198.496)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box42" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 388.801, 0.9, 198.496)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box43" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 388.801, 0.9, 207.752)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box44" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.913, 0.9, 219.325)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box45" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 371.273, 0.9, 219.325)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box46" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 371.026, 2.661, 213.471)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box47" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 382.298, 2.661, 213.471)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box48" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 347.026, 2.661, 213.471)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box49" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 347.026, 2.661, 205.244)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box50" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 347.026, 2.661, 180.151)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box51" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 325.34, 2.661, 180.151)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box52" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 325.34, 2.661, 196.309)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box53" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 325.34, 2.661, 224.876)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box54" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 334.34, 2.661, 224.876)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box55" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 355.979, 3.53238, -335.858)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box56" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 355.979, 3.53238, -365.146)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box57" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 333.028, 3.53238, -348.371)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box58" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 369.635, 3.53238, -365.146)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box59" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 369.635, 3.53238, -358.24)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box60" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 369.635, 3.53238, -358.24)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box61" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 355.979, 3.53238, -314.515)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box62" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.913, 0.9, -327.676)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box63" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 371.692, 0.9, -346.384)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box64" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.913, 0.9, -340.082)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box65" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 375.913, 0.9, -340.082)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box66" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 375.913, 0.9, -330.188)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box67" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 382.086, 0.9, -350.456)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box68" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 382.086, 0.9, -336.631)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box69" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 388.801, 0.9, -336.631)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box70" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 388.801, 0.9, -327.374)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box71" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.913, 0.9, -315.802)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box72" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 371.273, 0.9, -315.802)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box73" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 371.026, 2.661, -321.656)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box74" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 382.298, 2.661, -321.656)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box75" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 347.026, 2.661, -321.656)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box76" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 347.026, 2.661, -329.883)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box77" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 347.026, 2.661, -354.976)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box78" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 325.34, 2.661, -354.976)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box79" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 325.34, 2.661, -338.817)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box80" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 325.34, 2.661, -310.251)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box81" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 334.34, 2.661, -310.251)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box82" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -343.625, 3.53238, -335.858)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box83" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -343.625, 3.53238, -365.146)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box84" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -366.577, 3.53238, -348.371)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box85" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -329.97, 3.53238, -365.146)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box86" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -329.97, 3.53238, -358.24)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box87" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -329.97, 3.53238, -358.24)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box88" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -343.625, 3.53238, -314.515)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box89" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -335.692, 0.9, -327.676)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box90" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -327.913, 0.9, -346.384)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box91" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -335.692, 0.9, -340.082)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box92" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -323.692, 0.9, -340.082)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box93" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -323.692, 0.9, -330.188)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box94" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -317.518, 0.9, -350.456)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box95" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -317.518, 0.9, -336.631)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box96" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -310.804, 0.9, -336.631)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box97" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -310.804, 0.9, -327.374)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box98" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -335.692, 0.9, -315.802)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box99" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -328.332, 0.9, -315.802)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box100" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -328.579, 2.661, -321.656)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box101" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -317.307, 2.661, -321.656)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box102" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -352.579, 2.661, -321.656)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box103" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -352.579, 2.661, -329.883)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box104" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -352.579, 2.661, -354.976)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box105" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -374.264, 2.661, -354.976)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box106" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -374.264, 2.661, -338.817)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box107" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -374.264, 2.661, -310.251)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box108" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -365.264, 2.661, -310.251)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box109" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -343.625, 3.53238, 646.62)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box110" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -343.625, 3.53238, 617.332)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box111" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -366.577, 3.53238, 634.107)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box112" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -329.97, 3.53238, 617.332)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box113" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -329.97, 3.53238, 624.238)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box114" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -329.97, 3.53238, 624.238)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box115" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -343.625, 3.53238, 667.963)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box116" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -335.692, 0.9, 654.802)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box117" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -327.913, 0.9, 636.094)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box118" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -335.692, 0.9, 642.396)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box119" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -323.692, 0.9, 642.396)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box120" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -323.692, 0.9, 652.291)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box121" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -317.518, 0.9, 632.023)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box122" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -317.518, 0.9, 645.847)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box123" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -310.804, 0.9, 645.847)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box124" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -310.804, 0.9, 655.104)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box125" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -335.692, 0.9, 666.677)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box126" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -328.332, 0.9, 666.677)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box127" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -328.579, 2.661, 660.822)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box128" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -317.307, 2.661, 660.822)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box129" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -352.579, 2.661, 660.822)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box130" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -352.579, 2.661, 652.596)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box131" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -352.579, 2.661, 627.503)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box132" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -374.264, 2.661, 627.503)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box133" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -374.264, 2.661, 643.661)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box134" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -374.264, 2.661, 672.227)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box135" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -365.264, 2.661, 672.227)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box136" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 330.257, 3.53238, 646.62)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box137" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 330.257, 3.53238, 617.332)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box138" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 307.306, 3.53238, 634.107)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box139" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 343.913, 3.53238, 617.332)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box140" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 343.913, 3.53238, 624.238)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box141" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 343.913, 3.53238, 624.238)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box142" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 330.257, 3.53238, 667.963)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box143" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 338.191, 0.9, 654.802)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box144" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 345.97, 0.9, 636.094)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box145" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 338.191, 0.9, 642.396)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box146" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 350.191, 0.9, 642.396)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box147" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 350.191, 0.9, 652.291)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box148" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 356.364, 0.9, 632.023)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box149" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 356.364, 0.9, 645.847)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box150" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.079, 0.9, 645.847)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box151" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.079, 0.9, 655.104)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box152" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 338.191, 0.9, 666.677)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box153" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 345.551, 0.9, 666.677)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box154" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 345.303, 2.661, 660.822)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box155" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 356.576, 2.661, 660.822)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box156" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 321.304, 2.661, 660.822)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box157" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 321.304, 2.661, 652.596)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box158" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 321.304, 2.661, 627.503)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box159" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 299.618, 2.661, 627.503)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box160" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 299.618, 2.661, 643.661)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box161" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 299.618, 2.661, 672.227)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box162" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 308.618, 2.661, 672.227)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box163" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 693.736, 3.53238, 646.62)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box164" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 693.736, 3.53238, 617.332)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box165" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 670.784, 3.53238, 634.107)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box166" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 707.391, 3.53238, 617.332)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box167" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 707.391, 3.53238, 624.238)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box168" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 707.391, 3.53238, 624.238)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box169" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 693.736, 3.53238, 667.963)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box170" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 701.67, 0.9, 654.802)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box171" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 709.449, 0.9, 636.094)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box172" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 701.67, 0.9, 642.396)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box173" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 713.67, 0.9, 642.396)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box174" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 713.67, 0.9, 652.291)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box175" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 719.843, 0.9, 632.023)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box176" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 719.843, 0.9, 645.847)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box177" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 726.558, 0.9, 645.847)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box178" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 726.558, 0.9, 655.104)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box179" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 701.67, 0.9, 666.677)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box180" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 709.029, 0.9, 666.677)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box181" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 708.782, 2.661, 660.822)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box182" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 720.054, 2.661, 660.822)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box183" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 684.783, 2.661, 660.822)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box184" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 684.783, 2.661, 652.596)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box185" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 684.783, 2.661, 627.503)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box186" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 663.097, 2.661, 627.503)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box187" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 663.097, 2.661, 643.661)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box188" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 663.097, 2.661, 672.227)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box189" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 672.097, 2.661, 672.227)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box190" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 693.736, 3.53238, -118.468)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box191" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 693.736, 3.53238, -147.756)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box192" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 670.784, 3.53238, -130.981)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box193" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 707.391, 3.53238, -147.756)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box194" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 707.391, 3.53238, -140.85)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box195" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 707.391, 3.53238, -140.85)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box196" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 693.736, 3.53238, -97.1251)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box197" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 701.67, 0.9, -110.286)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box198" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 709.449, 0.9, -128.994)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box199" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 701.67, 0.9, -122.692)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box200" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 713.67, 0.9, -122.692)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box201" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 713.67, 0.9, -112.797)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box202" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 719.843, 0.9, -133.065)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box203" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 719.843, 0.9, -119.241)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box204" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 726.558, 0.9, -119.241)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box205" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 726.558, 0.9, -109.984)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box206" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 701.67, 0.9, -98.4113)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box207" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 709.029, 0.9, -98.4113)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box208" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 708.782, 2.661, -104.266)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box209" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 720.054, 2.661, -104.266)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box210" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 684.783, 2.661, -104.266)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box211" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 684.783, 2.661, -112.492)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box212" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 684.783, 2.661, -137.585)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box213" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 663.097, 2.661, -137.585)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box214" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 663.097, 2.661, -121.427)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box215" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 663.097, 2.661, -92.8608)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box216" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 672.097, 2.661, -92.8608)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box217" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 337.078, 3.53238, -118.468)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box218" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 337.078, 3.53238, -147.756)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box219" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 314.126, 3.53238, -130.981)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box220" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 350.733, 3.53238, -147.756)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box221" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 350.733, 3.53238, -140.85)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box222" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 350.733, 3.53238, -140.85)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box223" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 337.078, 3.53238, -97.1251)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box224" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 345.011, 0.9, -110.286)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box225" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 352.791, 0.9, -128.994)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box226" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 345.011, 0.9, -122.692)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box227" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 357.011, 0.9, -122.692)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box228" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 357.011, 0.9, -112.797)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box229" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.185, 0.9, -133.065)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box230" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.185, 0.9, -119.241)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box231" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 369.899, 0.9, -119.241)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box232" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 369.899, 0.9, -109.984)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box233" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 345.011, 0.9, -98.4113)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box234" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 352.371, 0.9, -98.4113)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box235" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 352.124, 2.661, -104.266)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box236" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 363.396, 2.661, -104.266)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box237" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 328.125, 2.661, -104.266)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box238" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 328.125, 2.661, -112.492)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box239" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 328.125, 2.661, -137.585)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box240" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 306.439, 2.661, -137.585)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box241" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 306.439, 2.661, -121.427)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box242" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 306.439, 2.661, -92.8608)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box243" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 315.439, 2.661, -92.8608)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box244" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -481.551, 3.53238, -118.468)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box245" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -481.551, 3.53238, -147.756)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box246" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -504.503, 3.53238, -130.981)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box247" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -467.896, 3.53238, -147.756)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box248" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -467.896, 3.53238, -140.85)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box249" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -467.896, 3.53238, -140.85)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box250" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -481.551, 3.53238, -97.1251)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box251" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -473.618, 0.9, -110.286)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box252" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -465.839, 0.9, -128.994)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box253" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -473.618, 0.9, -122.692)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box254" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -461.618, 0.9, -122.692)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box255" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -461.618, 0.9, -112.797)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box256" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -455.444, 0.9, -133.065)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box257" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -455.444, 0.9, -119.241)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box258" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -448.73, 0.9, -119.241)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box259" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -448.73, 0.9, -109.984)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box260" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -473.618, 0.9, -98.4113)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box261" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -466.258, 0.9, -98.4113)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box262" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -466.505, 2.661, -104.266)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box263" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -455.233, 2.661, -104.266)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box264" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -490.505, 2.661, -104.266)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box265" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -490.505, 2.661, -112.492)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box266" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -490.505, 2.661, -137.585)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box267" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -512.19, 2.661, -137.585)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box268" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -512.19, 2.661, -121.427)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box269" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -512.19, 2.661, -92.8608)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box270" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -503.19, 2.661, -92.8608)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box271" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -481.551, 3.53238, -578.566)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box272" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -481.551, 3.53238, -607.854)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box273" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -504.503, 3.53238, -591.079)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box274" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -467.896, 3.53238, -607.854)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box275" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -467.896, 3.53238, -600.948)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box276" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -467.896, 3.53238, -600.948)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box277" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -481.551, 3.53238, -557.223)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box278" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -473.618, 0.9, -570.384)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box279" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -465.839, 0.9, -589.092)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box280" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -473.618, 0.9, -582.79)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box281" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -461.618, 0.9, -582.79)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box282" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -461.618, 0.9, -572.895)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box283" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -455.444, 0.9, -593.163)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box284" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -455.444, 0.9, -579.339)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box285" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -448.73, 0.9, -579.339)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box286" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -448.73, 0.9, -570.082)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box287" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -473.618, 0.9, -558.509)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box288" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -466.258, 0.9, -558.509)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box289" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -466.505, 2.661, -564.364)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box290" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -455.233, 2.661, -564.364)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box291" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -490.505, 2.661, -564.364)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box292" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -490.505, 2.661, -572.59)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box293" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -490.505, 2.661, -597.683)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box294" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -512.19, 2.661, -597.683)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box295" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -512.19, 2.661, -581.525)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box296" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -512.19, 2.661, -552.959)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box297" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -503.19, 2.661, -552.959)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box298" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 70.2666, 3.53238, -578.566)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box299" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 70.2666, 3.53238, -607.854)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box300" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 47.315, 3.53238, -591.079)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box301" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 83.9221, 3.53238, -607.854)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box302" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 83.9221, 3.53238, -600.948)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box303" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 83.9221, 3.53238, -600.948)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box304" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 70.2666, 3.53238, -557.223)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box305" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 78.2003, 0.9, -570.384)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box306" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 85.9794, 0.9, -589.092)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box307" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 78.2003, 0.9, -582.79)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box308" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 90.2003, 0.9, -582.79)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box309" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 90.2003, 0.9, -572.895)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box310" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 96.3736, 0.9, -593.163)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box311" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 96.3736, 0.9, -579.339)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box312" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 103.088, 0.9, -579.339)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box313" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 103.088, 0.9, -570.082)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box314" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 78.2003, 0.9, -558.509)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box315" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 85.5599, 0.9, -558.509)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box316" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 85.3129, 2.661, -564.364)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box317" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 96.5851, 2.661, -564.364)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box318" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 61.3134, 2.661, -564.364)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box319" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 61.3134, 2.661, -572.59)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box320" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 61.3134, 2.661, -597.683)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box321" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 39.6277, 2.661, -597.683)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box322" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 39.6277, 2.661, -581.525)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box323" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 39.6277, 2.661, -552.959)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box324" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 48.6277, 2.661, -552.959)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box325" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -729.337, 3.53238, 322.189)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box326" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -729.337, 3.53238, 292.902)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box327" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -752.289, 3.53238, 309.677)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box328" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -715.682, 3.53238, 292.902)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box329" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -715.682, 3.53238, 299.808)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box330" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -715.682, 3.53238, 299.808)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box331" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -729.337, 3.53238, 343.532)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box332" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -721.403, 0.9, 330.372)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box333" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -713.624, 0.9, 311.664)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box334" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -721.403, 0.9, 317.966)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box335" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -709.403, 0.9, 317.966)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box336" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -709.403, 0.9, 327.86)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box337" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -703.23, 0.9, 307.592)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box338" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -703.23, 0.9, 321.417)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box339" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -696.515, 0.9, 321.417)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box340" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -696.515, 0.9, 330.673)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box341" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -721.403, 0.9, 342.246)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box342" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -714.044, 0.9, 342.246)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box343" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -714.291, 2.661, 336.392)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box344" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -703.019, 2.661, 336.392)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box345" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -738.29, 2.661, 336.392)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box346" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -738.29, 2.661, 328.165)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box347" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -738.29, 2.661, 303.072)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box348" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -759.976, 2.661, 303.072)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box349" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -759.976, 2.661, 319.23)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box350" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -759.976, 2.661, 347.797)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box351" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -750.976, 2.661, 347.797)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box352" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 719.86, 3.53238, -793.273)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box353" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 719.86, 3.53238, -822.561)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box354" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 696.909, 3.53238, -805.786)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box355" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 733.516, 3.53238, -822.561)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box356" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 733.516, 3.53238, -815.655)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box357" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 733.516, 3.53238, -815.655)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box358" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 719.86, 3.53238, -771.93)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box359" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 727.794, 0.9, -785.091)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box360" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 735.573, 0.9, -803.799)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box361" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 727.794, 0.9, -797.497)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box362" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 739.794, 0.9, -797.497)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box363" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 739.794, 0.9, -787.602)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box364" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 745.967, 0.9, -807.87)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box365" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 745.967, 0.9, -794.046)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box366" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 752.682, 0.9, -794.046)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box367" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 752.682, 0.9, -784.789)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box368" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 727.794, 0.9, -773.216)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box369" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 735.154, 0.9, -773.216)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box370" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 734.907, 2.661, -779.071)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box371" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 746.179, 2.661, -779.071)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box372" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 710.907, 2.661, -779.071)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box373" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 710.907, 2.661, -787.297)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box374" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 710.907, 2.661, -812.39)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box375" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 689.221, 2.661, -812.39)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box376" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 689.221, 2.661, -796.232)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box377" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 689.221, 2.661, -767.666)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box378" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 698.221, 2.661, -767.666)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box379" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 719.86, 3.53238, 215.851)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box380" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 719.86, 3.53238, 186.563)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box381" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 696.909, 3.53238, 203.338)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box382" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 733.516, 3.53238, 186.563)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box383" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 733.516, 3.53238, 193.469)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box384" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 733.516, 3.53238, 193.469)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box385" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 719.86, 3.53238, 237.194)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box386" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 727.794, 0.9, 224.033)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box387" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 735.573, 0.9, 205.325)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box388" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 727.794, 0.9, 211.627)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box389" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 739.794, 0.9, 211.627)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box390" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 739.794, 0.9, 221.522)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box391" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 745.967, 0.9, 201.254)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box392" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 745.967, 0.9, 215.078)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box393" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 752.682, 0.9, 215.078)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box394" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 752.682, 0.9, 224.335)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box395" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 727.794, 0.9, 235.908)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box396" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 735.154, 0.9, 235.908)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box397" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 734.907, 2.661, 230.053)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box398" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 746.179, 2.661, 230.053)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box399" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 710.907, 2.661, 230.053)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box400" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 710.907, 2.661, 221.827)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box401" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 710.907, 2.661, 196.734)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box402" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 689.221, 2.661, 196.734)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box403" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 689.221, 2.661, 212.892)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box404" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 689.221, 2.661, 241.458)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box405" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, 698.221, 2.661, 241.458)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box406" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -107.437, 3.53238, 339.292)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box407" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -107.437, 3.53238, 310.004)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box408" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -130.389, 3.53238, 326.779)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box409" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -93.7817, 3.53238, 310.004)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box410" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -93.7817, 3.53238, 316.91)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box411" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -93.7817, 3.53238, 316.91)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box412" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -107.437, 3.53238, 360.635)
+material_overlay = SubResource("StandardMaterial3D_ya4ey")
+use_collision = true
+size = Vector3(3, 4, 3)
+
+[node name="box413" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -99.5036, 0.9, 347.474)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box414" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -91.7245, 0.9, 328.766)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box415" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -99.5036, 0.9, 335.068)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box416" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -87.5035, 0.9, 335.068)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box417" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -87.5035, 0.9, 344.963)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box418" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -81.3303, 0.9, 324.695)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box419" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -81.3303, 0.9, 338.519)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box420" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -74.6156, 0.9, 338.519)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box421" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -74.6156, 0.9, 347.776)
+material_overlay = SubResource("StandardMaterial3D_eb6dy")
+use_collision = true
+
+[node name="box422" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -99.5036, 0.9, 359.349)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box423" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -92.1439, 0.9, 359.349)
+material_overlay = SubResource("StandardMaterial3D_trceg")
+use_collision = true
+size = Vector3(3, 1, 3)
+
+[node name="box424" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -92.391, 2.661, 353.494)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box425" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -81.1188, 2.661, 353.494)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box426" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -116.391, 2.661, 353.494)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box427" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -116.391, 2.661, 345.268)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box428" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -116.391, 2.661, 320.175)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box429" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -138.076, 2.661, 320.175)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box430" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -138.076, 2.661, 336.333)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box431" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -138.076, 2.661, 364.899)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
+
+[node name="box432" type="CSGBox3D" parent="map"]
+transform = Transform3D(0.977822, 0, 0, 0, 1.76757, 0, 0, 0, 0.977822, -129.076, 2.661, 364.899)
+material_overlay = SubResource("StandardMaterial3D_a8y0u")
+use_collision = true
+size = Vector3(1, 3, 1)
